@@ -4,7 +4,7 @@
 
 <div>
   <img src="https://img.shields.io/badge/sql-white?logo=sql&style=for-the-badge" title="SQL" alt="SQL" height="40"/>&nbsp;
-  <img src="https://img.shields.io/badge/pandas-white?logo=pandas&logoColor=blue&style=for-the-badge" title="PostgreSQL" alt="PostgreSQL" height="40"/>&nbsp;
+  <img src="https://img.shields.io/badge/postgresql-white?logo=postgresql&logoColor=blue&style=for-the-badge" title="PostgreSQL" alt="PostgreSQL" height="40"/>&nbsp;
   <img src="https://img.shields.io/badge/redash-white?logo=redash&logoColor=black&style=for-the-badge" title="Redash" alt="Redash" height="40"/>&nbsp;
 </div>
 
